@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Forge Sync Mobile",
-    "slug": "mobile-app",
+    "name": "Forge Sync",
+    "slug": "workspace",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,17 +20,22 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0a0a0a"
       },
-      "package": "com.forgesync.mobile",
+      "package": "com.forgesync.app",
       "permissions": [
         "CAMERA",
         "RECORD_AUDIO",
         "MODIFY_AUDIO_SETTINGS"
       ]
     },
+    "owner": "dhanushcjj",
     "extra": {
       "eas": {
-        "projectId": "850314f6-c943-4043-9057-3fbc0592f034"
+        "projectId": "86bf3e4f-02fb-447d-9a0a-3acf8c1e3e70"
       }
-    }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
   }
 }
